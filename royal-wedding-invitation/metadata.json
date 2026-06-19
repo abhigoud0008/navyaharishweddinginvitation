@@ -1,0 +1,6 @@
+{
+  "name": "Royal Wedding Invitation",
+  "description": "A luxurious and romantic wedding website for Harish & Navya, wedding on June 24, 2026, set in Palakurthy SLN Function Hall.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
